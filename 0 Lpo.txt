@@ -1,4 +1,4 @@
-### Leporish Dictionary update 30.11.26 (5950 lemmas)(N1: 03.12.25):
+### Leporish Dictionary update 09.12.2026 (5957 lemmas)(N1: 03.12.25):
 //all materials: https://github.com/Roflenko/LpoFtl   ,
 // https://drive.google.com/drive/folders/1bAzzh8gHhv9JwHQLpxnrorTEpVuEgBOn?usp=drive_link
 //social: https://t.me/LpoFtl   https://vk.com/LpoFtl   //author: https://vk.com/agpucok
@@ -11,7 +11,7 @@
 • simple dictionary work: seek words as they are
 • simple voice and song synthesis
 • compact 1-byte math in font
-// made by engineer and bard leporids from Ftl world
+// made by engineer and bard leporids from Cherel planet
 
 # [BASE] rules:
 -- letters (sorted: vowels›easy›hard):   // Ru trancription after «::»
@@ -37,7 +37,7 @@
 . recognize as in English: Performer -> Action -> Affected; within the category: adjective|adverb -> noun|verb
 • there are function words that clarify the word, or change the word order:
 . in dictionary: "[z]" after word, "[d]" before word, "[l]" link word (reset word order), [nothing] ordinary words
-• only proper names begin with a capital letter.   homonyms can be among them
+• only proper names begin with a capital letter . homonyms can be among them
 -- how to translate with pure TXT dictionary:
 • from Leporish: search "Lpo =" marked as full word, or regular expression "\bLpo\s="
 . first phrase in translation slot has priority
@@ -62,6 +62,8 @@
 -- digraphs:
 . "ts" = Ru"ц"  //& may use «ц» symbol, but not in dictionary main form
 . "qq" = Ru"щ"  //& may use «щ» symbol, but not in dictionary main form
+. "dj" = Eng"j"
+. "dz" = Jp"dz"
 -- "i" = Ru"й":
 • after vowel ¬before vowels&"x,w,y": "ei" = Ru"эй"
 • in "ie, ii" at word start › "ie, ii" = Ru"йэ, йи"
@@ -127,7 +129,7 @@ i == [z] plural(2+) clarifier @ множественная форма   ^ h   //at sentence start 
 . concatenate «i», if there is no conflict with other lemmas
 u == [z] affected object clarifier @ объект воздействуемости, Винительный Падеж   ^ wbj, uf, iu   //at sentence start works as "uf"
 . concatenate «u», if there is no conflict with other lemmas
-e == [z] pronoun clarifier @ прилагательное (КАКОЙ)   ^ yh   //at sentence start works as discontent
+e == [z] adjective clarifier @ прилагательное (КАКОЙ)   ^ yh   //at sentence start works as discontent
 . concatenate «e», if there is no conflict with other lemmas
 o == [z] adverb clarifier (HOW) @ наречие (КАК)   ^ ob //at sentence start works as "ob"
 . concatenate «o», if there is no conflict with other lemmas
@@ -147,7 +149,7 @@ ei == [z] more (suffix form), -er @ более (суффикс форма)   //at sentence start 
 eq == [z] most (suffix form), -est @ наиболее (суффикс форма)
 ic == [z] big one, enlarger @ увеличитель   ^ ici
 ici = "ic i" == [z] (plural)
-ik == [z] small one, diminutive @ уменьшитель   ^ qan, iki
+ik == [z] small one, diminutive @ уменьшитель, ласкательное  ^ qan, iki
 iki = "ik i" == [z] (plural)
 qan == [z] affectionate form @ ласковая форма   ^ sma, ik //Jp etymology
 . concatenate «q», if there is no conflict with other lemmas
@@ -165,7 +167,7 @@ sa == [z] feminitive, turns into a female @ феминитив, превращает в женщину   ^ 
 sae = "sa i" == [z] (plural) feminitive @ множественный феминитив
 ov == [z] masculinitive, turns into a male @ маскулинитив, превращает в мужчину   ^ mn, ovi
 ovi = "ov i" == [z] (plural) masculinitive @ множественный маскулинитив
-yn == [z] child of this @ ребёнок этого   ^ kid, yni
+yn == [z] child of this @ ребёнок этого, детёныш   ^ kid, yni
 yni = "yn i" == [z] (plural) children of this @ дети этого
 ika == [z] knowledge area about this, the science of @ область знаний об этом, наука о
 zm = ism == [z] teaching, behavior @ учение, манера поведения   ^ ix
@@ -249,7 +251,7 @@ xb == [d] oral pointer of proper names until long pause @ устный префикс имён со
 n = ne = ¬ = nou = noup = nea == [d] not, no, nay, nope @ не   ^ da, ni, nglf, ny
 da = ¬¬ = aha = aga = ugu == [d] yes, ya @ да, ага, угу   ^ n, ok, d, dx
 h = en = & == [d] and, intersect @ и, пересечение   ^ englf, i, c
-qi = | == [d] or @ или, объединение   //Ukr "чи"
+qi = | == [d] or, either @ или, объединение   //Ukr "чи"
 li = ¬| == [d] xor @ либо, исключающее или
 ni = "en n" = &¬ == [d] and not, neither @ ни, и не
 
@@ -266,7 +268,7 @@ bi = :: = -` == [l] be, am, is, are, was, have properties @ являться, является, 
 bia = "bi qa" == [l] become @ становиться, становление, ставать
 bie = "bi d" == [l] became @ стал, установленный, стать
 bu = "zy bi" == [l] will be @ буду, будет   ^ fwq
-bue = "bu d" == [l] will became @ станет
+bue = "bu d" == [l] will become @ станет
 vy = "pa bi" == [l] was, were @ был, была, было   ^ roc
 vye = "pa bie" == [l] had become @ стал в прошлом
 sii = simi = "~ " == [l] similar to @ похожее на, подобен этому, как, походить на   ^ sim, ipo
@@ -380,7 +382,7 @@ anpu = anpun = ** = •• = "an pun" = "pun pun" == subparagraph @ подпункт   //see
 dot = . == dot @ точка, точечный  ^ gdt, doti
 "dot   " = ". " == put a period, finish a sentence @ поставить точку, закончить предложение
 doti = "dot i" == dots @ точки
-koa = , = kma = koma == comma @ запятая
+koa = , = kma = koma = zpt == comma @ запятая
 doko = dotko = ; = ., = "dot koa" == semicolon @ точка с запятой   ^ navsp, trstr
 dudo = dudot = "duf e dot" == colon @ двоеточие   ^ :
 apos = ' == apostrophe @ апостроф   ^ dff   //see epenthesis controls in description
@@ -485,7 +487,7 @@ ol == all @ все, всё   ^ uo, foo, fse, fsy
 uo = uol == whole, entire @ весь, целый   ^ ol, tsl
 fse = vse = "ol hu" == everybody, everyone @ все (одушевёлнные)   ^ ol
 fsy = vsy = "ol co" == everything @ всё   ^ ol
-bo = oba == both, either @ обе, оба
+bo = oba == both @ обе, оба
 nn = non = "n un" == noone, none @ никто или ничто, ни один, ни одного   ^ nhu, nco, NN
 nhu = nihu = ¬hu = "n hu" == nobody @ никто   ^ nn
 nco = nico = ¬co = "n co" == nothing @ ничто, ничего, ничо   ^ nn
@@ -578,8 +580,8 @@ tem = "ba et" == by that @ тем
 sam = "ba sx" == by self, by -self @ самостоятельно, собой, сам, само
 
 -- numerator pronouns @ СКОЛЬКО, числителя
-sko == how much @ сколько
-"sko o" = how much on a scale @ насколько
+yk = sko == how much @ сколько
+yko = "yk o" == how much on a scale @ насколько
 em == amount, quantity, number of @ количество, количественный, столько, число   ^ num
 sqe = "sq em" == that much @ столько
 fw = "ll em" == few, some @ несколько, немного, мало
@@ -659,7 +661,7 @@ gg = "gud gm" == good game, GG @ хорошая игра, спасибо за игру
 omg = omago = ylki = "o ma god" == oh my god, crikey, gosh, oh my goodness, Jeez @ о боже мой, батюшки, господи
 hh = he = hah = haha = kek = lol == lol, kek, ahaha (funny) @ лол, ахаха (смешно)   ^ laf, ha
 yma = ymay = deam = pipes = ykar == darn, damn (mild swearing) @ блин, чёрт, чорт (лёгкое ругательство), ёмаё, ёкарный   ^ qort, blin, bln, dm, dmn, hel
-yk == yikes, slight fright @ ёк, лёгкий испуг
+yi = yik == yikes, slight fright @ ёк, лёгкий испуг
 heil == glory to, long live, ave, heil @ славься, да здравствует
 hz = hk = "hu zna" = "hu ko" == who khows @ кто знает, хрен знает
 bsa = bisa == besides @ кроме того, к тому же
@@ -961,7 +963,7 @@ vtk = vtik == vertical, vertically @ вертикаль, вертикальный, вертикально   ^ ap
 grz == horizont, horizontal, horizontally @ горизонт, горизонталь, горизонтальный, горизонтально   ^ prx
 
 -- cardinal directions @ стороны света
-orz == North @ Север, северный
+orz = norz == North @ Север, северный
 wg = wh == South @ Юг, южный
 vst == West @ Запад, западный
 ist == East @ Восток, восточный
@@ -1368,7 +1370,7 @@ wbi = wbili == jubilee, anniversary @ юбилей, праздництво
 dnw = dnwh = RD = "rod dn" == Birthday (or similar) @ днюха, День Рождения или схожий, День Рожденья
 vh = veh = vek = "100ir" == century @ век, вековой, века, столетие, столетний   //Do not use Roman numerals!
 vha = veha == milestone, landmark @ веха   ^ zna
-urs = kurs == course @ временной период, поток, курсировать
+urs = kurs == course @ временной период, поток, курс, курсировать
 cdu = cdul == schedule @ расписание
 era = epoha == era, epoch @ эпоха, эпохальный, эра
 -- day time:
@@ -1590,7 +1592,8 @@ ele = elq == electricity, electric, electrify @ электричество, электрический, эл
 qj = qaj = qarj = zar = "gt ng" == charge @ заряд, зарядить, заряжать, зарядка, заряженный, заряжено
 "di zar" == discharge @ разрядить, разрядиться, разрядка   ^ qjk
 qjk = qja = "qj ak" == charger @ зарядник, зарядное устройство
-tok = flwk = flwks = strim == flow, current, creek, brook, rivulet, stream, flux, flood, torrent @ течение, течь, поток, ручей, трансляция   ^ utq
+tok = flwk = flwks = strim == flow, current, creek, brook, rivulet, stream, flux, flood, torrent @ течение, течь, поток, ручей, трансляция   ^ utq, toki
+toki = "tok i" == flows @ потоки
 itok = "in tok" == inflow, influx @ приток, наплыв, втекание
 utok = "ut tok" == outflow, deflux @ отток
 jx = jit = trux = kvirt == jet, stream, squirt @ струя, струиться, струйный, реактивный, сквирт
@@ -1918,7 +1921,8 @@ azan = azane = "az ane" == planet alien @ инопланетный   ^ quj, azanx
 azanx = "az ane xn" == planet alien creature @ инопланетянин   ^ quj
 mun = luna == moon @ луна   ^ mufo, mon
 wtl = satl = sput == satellite, sputnik @ спутник, спутниковый
-zvy = star == star @ звезда, звёздный, звёздочка   ^ pun, sol, szvy
+zvy = star = astra == star @ звезда, звёздный, звёздочка   ^ pun, sol, szvy
+zvyx = "zvy ika" == astrology, the science of the stars @ астрология, наука о звёздах
 sol == sun, sunny @ солнце, солнечный, солнечно
 ansi = anesi = "ane sis" == planetary system @ планетарная система
 szvy = sozvy == constellation @ созвездие   ^ zvy
@@ -2265,7 +2269,7 @@ ole = olen = doe = lani == deer, doe @ олень, лань, ёль
 atil = atila == antelope @ антилопа
 ulf = vulf == wolf @ волк, волчий
 ulfi = "ulf i" == wolves @ волки
-koy = koyt == coyote @ койот
+koyt == coyote @ койот
 rino == rhino @ носорог, носорожий
 xka == yak @ як
 grg = grig == grasshopper, grig @ кузнечик   ^ cvq
@@ -2780,7 +2784,7 @@ ros = rost = "gro sx" == grow, growth @ рост, расти, растущий, вырасти, вырастат
 abio == abiotic @ абиотический, неживой   ^ add
 ds = dz = mort == die, death, demise @ смерть, умирать, умереть, погибать, погибающий, погибший, дохнуть, кончина, отмирать, отмереть, отмерший
 dai = "ds ai" == die(wish your death) @ умри(пожелание смерти)
-dd = doh = "ds d" == dead, deceased, mortified, died @ мёртвый, умерший, умертвённый, сдохнуть, сдохший, дохлый, покойник, покойный, усопший
+dd = doh = "ds de" == dead, deceased, mortified, died @ мёртвый, умерший, умертвённый, сдохнуть, сдохший, дохлый, покойник, покойный, усопший
 rup = trup = "dd tb" == corpse, dead body @ труп, трупный, мертвяк
 dke = dike = dikei == decay @ разложение, распад, разлагающийся
 gni = gnil == rot, rotten, decay, perishable @ гниль, гнилой, сгнить   ^ tln, mudi
@@ -3218,7 +3222,7 @@ dc == dash @ рывок, бросаться, ринуться, рвануть
 dro = drop == drop, drop off @ ронять, уронить, высадить, высаживать (пассажира)
 rop = roup = tros = kanat == rope @ верёвка, верёвочный, канат, канатный, трос   ^ cnu
 cnu = cnur = "zin rop" == cord, lace @ шнур, шнурок, шнуровать, шнуровка, тонкая верёвка   ^ nyt, kord
-nyt = niti == thread @ нить, нитка    ^ cnu
+nyt = niti == thread @ нить, нитка    ^ cnu, tok
 xrn == yarn @ пряжа, прядильный, прядущий, прясть   ^ vif
 nt == net @ сеть (мягкая), сетевой, плести сеть   ^ mci, wnt
 mci == mesh @ тонкая гибкая сетка   ^ kmc
@@ -3405,7 +3409,7 @@ vifr = tkaq = "vif er" == weaver @ ткач, ткачиха
 lwn = laun == laundry (items), lavare, lave @ бельё для стирки, стирать одежду   ^ lwnn
 lwnn = launn = "lwn nx" == laundry (place) @ прачечная
 yly = bely = linn == linen @ постельное бельё, бельевой
-yko = maki = kosmt == makeup, maquillage, cosmetic, cosmetics @ макияж, косметика, косметический, наносить макияж   ^ grim
+koy = maki = kosmt == makeup, maquillage, cosmetic, cosmetics @ макияж, косметика, косметический, наносить макияж   ^ grim
 grim == greasepaint, makeup, war-paint @ грим, боевая раскраска   ^ maki
 rouj == rouge @ румяна   ^ flac
 hnq == handkerchief, kerchief, hanky, hankie, wiper @ носовой платок   ^ rag
@@ -3931,7 +3935,7 @@ cos = cose == highway @ шоссе   ^ trk
 vgn = vago = vagon == wagon, bogey @ вагон, повозка, тележка, телега
 pzd = pozd = trein == train @ поезд   ^ anv
 anv = anvei = "an vei" == metro, subway, underground @ подземка, подземный путь, метро
-vlo = velo == bicycle, bike @ велосипед, велик
+vlo = velo == bicycle, bike @ велосипед, велик   ^ vlor
 vlor = "vlo er" == bicyclist, cyclist @ велосипедист   ^ bkir
 moto == moto, motor, mechanized @ мото, моторный, механизированный
 bki = baik = "moto vlo" == bike, motorbike, motorcycle @ мотоцикл, мотоциклетный
@@ -4532,7 +4536,7 @@ vak = vakan = "n bzd" == vacant, vacancy @ не занято, вакантный, вакансия, вакан
 qln = qlen == member @ член
 domn = domen == domain, scope @ омен, сфера деятельности, область владений, рамки вопроса
 jb = job == work, job @ работа, задание, работать, работающий   ^ vrk, jbr, ojb, lbj, hj, kvs, ts, fij
-vrk = vork == work @ проделанная работа, сработает, сработать, получится, рабочий (метод)  ^ job
+vrk = vork = "jb rz" == work result @ проделанная работа, сработает, сработать, получится, рабочий (метод)  ^ job
 jbr = jobr = prol = "jb er" == worker, employee, workman, prole, proletarian, proletary @ работник, рабочий, пролетарий, служащий, трудящийся, сотрудник   ^ stf
 jbk = "jb ak" == workbench @ верстак
 eran == errand @ мелкое поручение
@@ -5262,7 +5266,7 @@ gorn == bugle, horn @ горн, рожок   ^ rog
 xz = lang == language, lingual @ язык (для общения), языковой, яз   ^ ling, xl, xzi
 xzi = langi = "xz i" == languages @ языки
 axz = "art xz" == constructed language @ искусственный язык, конланг
-vd = vrd = vord = slov == word @ слово, словесный   ^ nim, vdi, paw, frz
+vd = vrd = vord = slov == word, verbal @ слово, словесный   ^ nim, vdi, paw, frz
 vdi = "vd i" == words @ слова
 "du vd" == find words @ подбирать слова
 vdx = "vd ix" == formulation, wording @ формулировка   ^ afy
@@ -5275,7 +5279,7 @@ trs = tras = "pss f az xz" == translate, translation @ перевод (лингвистика) пер
 trsk = "trs ak" == translator program @ программа-переводчик
 trsl = "pss f oik glf" == transliteration, transliterate @ транслитерация, транслит, транслитерировать   ^ trs
 trsc == transcription @ транскрипция
-vok = "vd sis" == dictionary, vocabulary, glossary, lexicon, thesaurus @ словарь, словарный, глоссарий, лексикон, тезаурус
+vok = "vd sis" == dictionary, vocabulary, glossary, lexicon, thesaurus @ словарь, словарный, глоссарий, лексикон, тезаурус, лексика
 grm = grama = "snt sis" == grammar, grammatical @ грамматика, грамматический
 jgo = jgon == slang, slangy, jargon @ слэнг, сленговый, жаргон, жаргонный
 pdj = padj == case (lang) @ падеж, падежный
@@ -5322,6 +5326,7 @@ lst = list = spis == list @ список, перечислить, перечисляемый
 epz = epnz == epenthesis @ эпентеза, эпентезис
 slg = slog == syllable @ слог
 abug == abugida @ абугида
+mofm = "vd mof" == morpheme @ морфема
 
 -- semantics (meanings of words):
 sman == semantic(word meaning), semantics @ семантика (значение слов), семантический, 
@@ -5358,8 +5363,9 @@ nug = nuog = nuogd = "nuo gd" == guide to be smart, nooguide @ гайд на ум, ноога
 dy = dum = "ifo opc" == think, thinking @ думать, думающий, думание, мышление, мыслимый, мыслящий   ^ udy, ddy, ifo, zt
 udy = udum = "dum sru" == think, through @ продумать, продуманный, продумывать
 ddy = ddum = "di dy" == change your mind @ передумать
-zt = zot = kogn = "dy obj" == thought, cognitive @ мысль, мыслить, мысленный, мыслительный, когнитивный  ^ zti
+zt = zot = kogn = "dy obj" == thought, cognitive @ мысль, мыслить, мысленный, мыслительный, когнитивный  ^ zti, rumc
 zti = zoti = "zt i" == thought @ мысли
+rumc = "ikl zt" == rumination, cyclical thought @ руминация, цикличная мысль
 ogn = ogno == forecast, prognosis, predict @ прогноз, прозировать, прогнозирующий   ^ pror, fosi, hao
 hao = haos = "n ogn" == chaos @ хаос, хаотический, хаотично
 fosi == foresee @ предвиденье, предвидеть, предвосхитить, предвосхищат   ^ ogn
@@ -5414,7 +5420,7 @@ imp = "du btr" == improve, enhance, improvement, enhancement @ улучшить, улучшат
 mta = meta == most effective tactic aviable @ мета, лучшее известное   ^ vl
 sax = sph = usph == succes @ успех, успешно, успешный, успешность   ^ pb, rkd
 rkd = "top sax" == the highest success, record-breaking @ рекорд, рекордный, наивысший успех
-bw = bwti == beuty, beautiful, handsome @ красивый, красота, красиво
+bw = bwti == beauty, beautiful, handsome @ красивый, красота, красиво
 ho = hoq = hoc == want, desire, desirable @ хотеть, желание, желаемый, желательно, желать, хочет   ^ nid
 "n ho o" == reluctantly @ нехотя   ^ nid
 vic == wish @ пожелание пожелать (желать желаю), симулятивное желание
@@ -5699,7 +5705,7 @@ yim = itim == intimate @ интим, интимный
 spo = spok == calm, calmly, tranquil, tranquility @ спокойствие, спокойный, спокойно, успокоить, успокоиться, успокоение   ^ halq
 halq = "fh spo" == serene, halcyon, placid @ безмятежный, безмятежно, безмятежность
 bony = "b ony" == невозмутимый @ impassive, unperturbed, imperturbable, unflappable, unstirred, passionless   ^ ony
-aj = vaj = vajn == important, respect, importance @ важный, важно, уважать, важность
+aj = vaj = vajn == important, respect, importance @ важный, важно, уважать, важность   ^ marl
 ktk = krit = kritk == critical @ критический, критично, критануть, крит
 obv = obvi == obvious, obviously, evident, clearly, apparent @ очевидно, очевидный, очевидность
 bnl = banal = triv = trivi == trivial, banal @ тривиально, тривиальный, банальный, банально, банальность
@@ -5730,15 +5736,15 @@ ekc = ekcn == action @ высокая насыщенность действий, экшен, экшон, экшен, экшн
 drx = dram = drama == drama, dramatic @ драматически, драматично, драматический
 drm = drim == dream @ снящийся сон, сновидение   ^ sno, mqt
 mqt = mqta = meqta == dream you want to achieve @ мечта, мечтать   ^ drm
-nj = nej = jntl == jentle, jentle, gently @ нежный, нежно, нежнеть   ^ vj, tnd
+nj = nej = jntl == gentle, gently @ нежный, нежно, нежнеть   ^ vj, tnd
 vj = vjl = vej = vejl == courtesy, politeness, polite @ вежливый, вежливо, вежливость, учтивость, учтиво   ^ nj
 tnd == tender, delicate @ деликатный, деликатно   ^ nj
 wq = tqn = toqn == precision, accuracy, fidelity, exact, exactly @ точность, точный, точно   ^ toq
 swk = sekr == secret, secretly @ секрет, секретный, секретно, скрывать, засекречивать, засекретить, засекречено   ^ lrk
 swkr = "swk er" == secretary @ секретарь, хранящий тайны
-iy = iry = siry = sirys == sirious, siriously @ серьёзный, серьёзно, серьёзность
+iy = iry = siry = sirys == serious, seriously @ серьёзный, серьёзно, серьёзность
 zps = zapas = rzv == spare, reserve @ запас, запасной, резерв, резервный, замена, лишний, запаска   ^ ctk
-agu = dbat == dispute, strife, debate, argue @ спорить спорный диспут дебаты
+agu = dbat == dispute, strife, debate, argue @ спорить, спорный, диспут, дебаты
 oso = osob == special @ особенно, особый, особенный, особо, особенность, специфика, специфический   ^ krt
 sry = srog = srik == strict, strictly, rigorously @ строгий, строго
 cok = epataj == shock, shocking @ шок, шокировать, шокирующий, эпатаж, эпатажный
@@ -5860,9 +5866,9 @@ abt = abit = habit == habit @ привычка, привыкший, привыкать, привыкнуть, привык
 "di abt" == wean oneself off @ отвыкнуть, отвыкать, отучаться
 nd = nid = nado = nada == need @ нужда, нужно, нужный, нужен, нуждаться, нуждаюсь, потребность   ^ ho, nuj, nnd
 nnd = "n nd" == superfluous, unnecessary @ излишний, лишний, ненужный, излишне   ^ lic
-nuj = "oj n ho, no nid fo" == maybe not want but need to @ надо, надобно, надобность, надобный, возможно не хочется но нужно для   ^ njd, mz
-njd = nujd == forced, compel, forcedly, have to @ вынужден (обстоятельствами), вынуждать, вынуждено, приходится, пришлось   ^ nid, nuj
-pu = enb = enbl == let, allow, allowence, permit, supposably, enable @ позволять, позволить, давать, давай, пусть, пустить, допустить, допустимо, допустимый, допуск, допущен, допущенный, допустим, отпущен   ^ fpu, upu, onq, rzc
+nuj = "oj n ho, no nid fo" == maybe not want but need to @ надо, надобно, надобность, надобный, возможно не хочется но нужно для   ^ nju, mz
+nju = njd = nujd == forced, compel, forcedly, have to @ вынужден (обстоятельствами), вынуждать, вынуждено, приходится, пришлось   ^ nid, nuj
+pu = enb = enbl == let, allow, allowence, permit, supposably, enable @ позволять, позволить, давать, давай, пусть, пустить, пропустить, допустить, допустимо, допустимый, допуск, допущен, допущенный, допустим, отпущен   ^ fpu, upu, onq, rzc
 "pu go" = let go @ отпустить, отпускать
 fpu = vpu = "pu f" == let in @ впустить, впускать, впущенный, впуск   ^ fho
 upu = "pu ut" == let out @ выпустить, выпускать, выпущенный, выпуск   ^ iho
@@ -6076,7 +6082,8 @@ omq == latchkey, skeleton key, picklock, lockpick, lock-pick, master key @ отмыч
 zn = znaq = dsu = desu == mean, means, meaning, matter @ значение, значить, значит, значащий, то есть, иметь в виду, означать   ^ zna, znk, uzn, znq poh   //Jp "desu"
 uzn = "un zn" == unambiguous @ однозначный, однозначно, однозначность   ^ fwz
 fwz = fwzn = "fw zn" == ambiguous, ambiguity, ambivalence, equivocation, polysemy @ неоднозначный, неоднозначно, неоднозначность, многозначный, многозначно, многозначность, двусмысленность, двусмысленный, двусмысленно   ^ uzn
-znq = "zn eq" == primary @ первостепенный, первичный, наиболее значимый
+znq = "zn eq" == primary @ первостепенный, первичный, наиболее значимый  ^ wrl
+wrl = marl = marg == marginal, secondary @ маргинал, маргинальный, маргинально, второстепенный   ^ aj
 zna == pointer, sign, signed, mark, marker @ знак, указатель, указывать, указывающий, маркер, табличка   ^ zn, sgn, ukk, iko, iga, vha
 iga = sgl = "ifo wa" == signal @ сигнал, сигнальный, сигнализировать   ^ zna
 ons = kons = "idx sis" == concept, notion, conception, doctrine @ концепт, концепция, концептуальный, понятие, понятийный, концептуализировать, идея, доктрина
@@ -6085,6 +6092,7 @@ onw = konw == conclusion @ умозаключение, логическое заключение, вывод
 dipl = diplom == diploma @ диплом, дипломный
 lb = lab = laba == laboratory, lab @ лаб, лаба, лаборатория, лабораторный   ^ lbj, labr
 lbj = "lb jb" == laboratory work, Practical @ лабораторная работа, практическая работа
+lbji = "lbj i" == laboratory works, Practicals @ лабораторные работы, практические работы
 labr == laboratory assistant @ лаборант
 jilb = biolb = "ji lb" == biolaboratory @ биолаборатория
 yml = smpl == sample, specimen @ образец, образцовый, образовывать, образовать, проба, пробный, пробно, пробовать
@@ -6251,7 +6259,7 @@ cif = cifr = kript == cipher, cypher, encrypted, cryptography @ шифр, шифровать,
 dcif = "di cif" == decipher, deciphering @ дешифровать, дешифровка, дешифровочный
 skx = skxt == script @ точный сценарий, сценарный    ^ scno, maor
 maor = "mao iru" == macros, macro instruction @ макрос, макро инструкция   ^ skx
-ikl = sikl == cycle @ цикл, цикличный   ^ lup
+ikl = sikl == cycle @ цикл, цикличный   ^ lup, rumc
 lup == loop @ петля, петлять, виток   ^ ikl
 fnk = unk = funk == function @ функция, функционировать, функционирующий, служебный
 "f(x)" = "fnk f ot x" == f function from x @ функция фэ от я
@@ -6521,6 +6529,8 @@ Grq == Greece, Greek @ Греция, греческий
 WCA = "Wd Ctt i of Amr" == United States of America, USA @ США
 SSSR = "Sow of Sov Socx Rpub i" = "Sov Sow" == USSR, Union of Soviet Socialist Republics @ СССР, Союз Советский Социалистических Республик
 Tat = Tata == Tatarstan, tartar, tatar @ Татарстан, татарский
+Pol = Polc == Poland, Polish @ Польша, польский
+
 
 # fantasy
 fik == fiction, fictional, come up with @ выдумка, выдуманный, выдумать, фиктивный, придумать, придумывать   ^ img, ftz, saifi, fanfik
@@ -6646,7 +6656,7 @@ ssk = ssak = ssaka = ssaki = "maw pe" == piss @ моча, ссать, ссанина, ссака, сса
 zlup = zlupa = zalup = zalupa = dikhd = "dik hd" == dickhead @ залупа, головка от хуя
 mudi = mudila = mudak = mudn = ueban = "maw gni" == genitals @ гениталии, муди, мудила, мудак, мудень, уёбок, уебан  ^ gni, hui, izd
 ehol = eshol = jopdra = jophol = "jop dra" == asshole @ анус, дырка в жопе, засранец, засранка   ^ anus
-loh = guf = luzr = slar = hlwpik = "luz er" = "sla er" = "hlw er" == sucker, goof, hick, loser @ лог, гуф, лузер, шваль, хлюпик, слабак, неудачник
+loh = guf = luzr = slar = hlwpik = "luz er" = "sla er" = "hlw er" == sucker, goof, hick, loser @ лох, гуф, лузер, шваль, хлюпик, слабак, неудачник
 dmb = dumb = dbil = debil = eblan = ieblan = rtad = "maw dur" == stupid, dull, dumb, dumbass, morron, retard @ дебил, тупица, дебильный   ^ dur, ili, zu, kab
 drq = droq = "maw fap" == jerk off, jark off @ мастурбировать, теребонькать, дрочить, дрочка, шликать   ^ fap, clk
 clk = clik = "gl drq" == female jerk off, shlick @ шликать, женская мастурбация
@@ -6757,8 +6767,8 @@ tridom = "tri dom"== tree house @ древесный дом
 Ћ. Consequence + modality of possibility @ Следствие + модальность возможности
 . Eng: The puny human was so impudent that we had to deal with him before nightfall
 . Rus: Человечишка был настолько наглым, что нам пришлось разобраться с ним до наступления ночи
-. Lpo: hma ik vy sou agl co vi njd dil ui q bf noq kam
-. . pronounce(Ru): «хэма ик вё соу агэл шо ви нэжэдэ ди уи чэ бэфэ ноч кам»
+. Lpo: hma ik vy sou agl co mi nju dil ui q bf noq kam
+. . pronounce(Ru): «хэма ик вё соу агэл шо ми нэжу ди уи чэ бэфэ ноч кам»
 
 Ќ. Topic-comment + emotions + uncertainty @ Топик-комментарий + эмоции + неопределённость
 . Eng: As for this strange feeling, I still can’t explain what exactly causes it
@@ -6780,21 +6790,27 @@ tridom = "tri dom"== tree house @ древесный дом
 . Тогда Северный ветер подул изо всех сил, но чем сильнее он дул, тем плотнее путник кутался в свой плащ; и наконец Северный ветер отказался от попытки
 . Тогда Солнце засияло тепло, и путник сразу же снял плащ
 . И так Северному ветру пришлось признать, что Солнце сильнее из них двоих
--- Lpo [286 glf]:
-. Orz Zf h Sol vy agu vq ws.eq, v tvr kam wkw.d f vom plc
-. zi sog.d co un hu 1e sax ars tvr pts qs plc bu kut ws.ei qm az
-. zy Orz Zf dut jy ka kn, no mo dut so mo uz tvr okw f plc; h f la Orz Zf ff att
+-- Lpo [285 glf]:
+. Orz Zf h Sol pa agu vq ws eq, v tvr kam wkw e f vom plc
+. zi sog d co un hu 1e sax ars tvr pts qs plc bu kut ws ei qm az
+. zy Orz Zf dut jy ka kn, no mo dut so mo uz tvr okw f plc; h f la Orz Zf ff tw
 . zy Sol vom six, h imi tvr pts qs plc
-. h so Orz Zf mz.d nfs co Sol vy ws.eq of 2
--- camelCase Lpo [209 glf]:
-. OrzZf&Sol.vyAguVqWsEq,vTvrKamWkwDFVomPlc
+. h so Orz Zf mz d nfs co Sol vy ws eq of 2
+-- camelCase Lpo [208 glf]:
+. OrzZf&Sol.paAguVqWsEq,vTvrKamWkwEFVomPlc
 . ziSogDCoUnHu.1eSaxArsTvrPtsQsPlcBuKutWsEiQmAz
-. zy.OrzZf.dutJyKaKn,noMoDutSoMoUzTvrOkwFPlc;&fLa.OrzZf.ffAtt
+. zy.OrzZf.dutJyKaKn,noMoDutSoMoUzTvrOkwFPlc;&fLa.OrzZf.ffTw
 . zy.Sol.vomSix,&imiTvrPtsQsPlc
 . &so.OrzZf.mzDNfsCo.Sol.vyWsEqOf2
 -- Lpo pronounce in Russian:
-. Орэзэ Зэф хэ Сол вё агу вэч юс эч, вэ тэвэр кам юкю дэ фэ вом пэлэш
+. Орэзэ Зэф хэ Сол па агу вэч юс эч, вэ тэвэр кам юкю э фэ вом пэлэш
 . зи согэ дэ шо ун ху ун э сая арэс тэвэр пэтэс чэс пэлэш бу кут юс эй чэм азэ
-. зё Орэзэ Зэф дут жэё ка кэн, но мо дут со мо узэ тэвэр окю фэ пэлэш; хэ фэ ла Орэзэ Зэф фэф атэт
+. зё Орэзэ Зэф дут жэё ка кэн, но мо дут со мо узэ тэвэр окю фэ пэлэш; хэ фэ ла Орэзэ Зэф фэф тю
 . зё Сол вом сия, хэ ими тэвэр пэтэс чэс пэлэш
 . хэ со Орэзэ Зэф мэзэ дэ нэфэс шо Сол вё юс эч оф ту
+-- Lpo ln azmo [341 glf]:
+. Norz Vind en Sol pa dbat viq sil eq, ve trvr kam okut e f vom plac
+. zi sogl d cto un hu un e usph fors trvr puts qs plac bu kaut sil ei qm az
+. zy Norz Vind dut hard hau kn, no mo dut so mo uzk trvr okut f plac; en f la Norz Vind surn trai
+. zy Sol vom cain, en imi trvr puts qs plac
+. en so Norz Vind mast d onfs cto Sol vy sil eq of duf
